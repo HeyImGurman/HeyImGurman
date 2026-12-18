@@ -40,7 +40,7 @@ A web app for keeping track of collaborate agile work
 
 - **Status:** In development
 - **Stack:** JavaScript, React, HTML, CSS
-- **Repository:** [link to repo](https://github.com/HeyImGurman/Kite-Studio)
+- **Repository:** [link to repo](https://github.com/HeyImGurman/goal-tracker.git)
 
 ---
 
