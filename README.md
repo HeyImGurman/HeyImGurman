@@ -1,50 +1,86 @@
-<h1 align="center">Heya, I'm Gurmanpreet Singh 👋</h1>
+# Gurmanpreet Singh
+
+Computer Science student focused on backend development with Java and Spring Boot, with a growing frontend skill set in JavaScript and React.
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/gurmanpreet-singh-481a91332/)
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:heyim.gurman@gmail.com)
+
+---
+
+## About
+
+I am a B.Tech Computer Science student who enjoys building reliable backend systems and pairing them with clean, usable interfaces. I learn by building projects and prefer understanding the fundamentals over relying on generated code.
+
+- **Primary focus:** Backend development with Java and Spring Boot
+- **Problem solving:** Data structures and algorithms in C++
+- **Currently building:** Kite Studio
+- **Currently learning:** JavaScript and React, alongside backend frameworks
+- **Open to collaborating on:** Backend projects, frontend projects, and UI/UX design
+- **Happy to talk about:** Backend development, web development, and tech trends
+
+---
+
+## Focus Areas
+
+**Backend Development**
+Designing and building server-side applications in Java with Spring Boot, including REST APIs, database integration, and application structure.
+
+**Data Structures and Algorithms**
+Solving problems in C++ with an emphasis on core patterns, time and space complexity, and clean implementations.
+
+**Frontend Development**
+Building responsive interfaces with HTML, CSS, JavaScript, and React.
+
+---
+
+## Featured Project
+
+### Kite Studio
+A web app for keeping track of collaborate agile work
+
+- **Status:** In development
+- **Stack:** JavaScript, React, HTML, CSS
+- **Repository:** [link to repo](https://github.com/HeyImGurman/Kite-Studio)
+
+---
+
+## Tech Stack
+
+**Backend**
+
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
+
+**Databases**
+
+![MySQL](https://img.shields.io/badge/MySQL-00f?style=for-the-badge&logo=mysql&logoColor=white)
+
+**DSA and Problem Solving**
+
+![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
+
+**Frontend**
+
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-323330?style=for-the-badge&logo=javascript&logoColor=F7DF1E)
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+
+**Tools**
+
+![Git](https://img.shields.io/badge/Git-F05033?style=for-the-badge&logo=git&logoColor=white)
+
+---
+
+## GitHub Stats
 
 <div align="center">
-  <img src="https://github.com/user-attachments/assets/a26b9944-dba4-41d7-89c6-a1cb7e534118" alt="Profile Banner" width="100%" />
-</div>
-
-<br>
-
-<div align="center">
-  <a href="https://www.linkedin.com/in/gurmanpreet-singh-481a91332/">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
-  </a>
-  <a href="mailto:heyim.gurman@gmail.com">
-    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email">
-  </a>
+  <img src="./profile-stats.svg" alt="GitHub stats for Gurmanpreet Singh" />
 </div>
 
 ---
 
-## 💫 About Me
+## Get in Touch
 
-*   🔭 I’m currently working on... **A Goal Tracker App**
-*   🌱 I’m currently learning... **JavaScript & React**
-*   👯 I’m looking to collaborate on... **UI/UX Design & Frontend Projects**
-*   💬 Ask me about... **Web Development, UI/UX, or Tech Trends**
-*   ⚡ Fun fact... **A tomato is actually a fruit!**
-
-<br>
-
-## 🛠 Languages and Tools
-
-<div align="left">
-  <img src="https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" />
-  <img src="https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3" />
-  <img src="https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E" alt="JavaScript" />
-  <img src="https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB" alt="React" />
-  <img src="https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54" alt="Python" />
-  <img src="https://img.shields.io/badge/mysql-%2300f.svg?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL" />
-  <img src="https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
-</div>
-
-<br>
-
-## 📊 My GitHub Stats
-
-<div align="center">
-  <img src="./profile-stats.svg" alt="My Stats" />
-</div>
-
----
+I am open to conversations about backend development, collaboration, and internship opportunities. Reach me on [LinkedIn](https://www.linkedin.com/in/gurmanpreet-singh-481a91332/) or at [heyim.gurman@gmail.com](mailto:heyim.gurman@gmail.com).
